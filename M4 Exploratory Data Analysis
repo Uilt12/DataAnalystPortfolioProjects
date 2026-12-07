@@ -1,1 +1,41 @@
+/*HOUSE PRICE EXPLORATORY DATA ANALYSIS USING SEABORN AND MATPLOTLIB */
 
+/*Task 2.1: Check summary statistics for the dataset.*/
+
+!pip install seaborn matplotlib
+df_house_price.describe()
+
+/*Task 2.2: Visualise the relationship between Square Feet and Price using a scatter plot.*/
+
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(10,6))
+sns.scatterplot(x='Square_Feet',y='Price', data=df_house_price)
+plt.title('Relationship Between Square feet and Price')
+plt.xlabel('Square Feet')
+plt.ylabel('Price')
+plt.show()
+
+/*Task 2.3: Visualise the distribution of the Price variable using a histogram.*/
+
+plt.figure(figsize=(10,6))
+sns.histplot(df_house_price['Price'],bins=10,kde=True)
+plt.title('Distribution of Price')
+plt.xlabel('Price')
+plt.ylabel('Frequency')
+plt.show()
+
+/*Task 2.4: Compute and visualize the correlation matrix between the features.*/
+
+numeric_df=df_house_price.select_dtypes(include=['float64','int64'])
+correlation_matrix=numeric_df.corr()
+
+plt.figure(figsize=(10,6))
+plt.imshow(correlation_matrix, cmap='coolwarm', interpolation='none')
+plt.colorbar()
+plt.xticks(range (len(correlation_matrix.columns)),correlation_matrix.columns,rotation=45)
+plt.yticks(range(len(correlation_matrix.columns)), correlation_matrix.columns)
+
+plt.title('Correlation Matrix')
+plt.show()
