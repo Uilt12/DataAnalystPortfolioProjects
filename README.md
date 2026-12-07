@@ -7,7 +7,7 @@ Comparison of Sales Data using Power BI:
 <img width="709" height="394" alt="image" src="https://github.com/user-attachments/assets/817c3867-6494-401f-a322-a7820479040f" />
 
 
-**Microsoft Fabric, Python, and Predictive Modeling for Housing Prices**
+**Predictive Modeling for Housing Prices using Python in Microsoft Fabric**
 
 *Review the Data Insertion Python Script:* **[HERE](https://github.com/Uilt12/DataAnalystPortfolioProjects/blob/main/Mission%204%20-%20Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression)**<br />
 *Review the Exploratory Data Analysis Script:* **[HERE](https://github.com/Uilt12/DataAnalystPortfolioProjects/blob/main/M4%20Importing%20Database)**<br />
