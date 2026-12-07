@@ -10,3 +10,4 @@ Power BI:
 
 **Microsoft Fabric, Python, and Predictive Modeling**
 *Review the Python Insertion Script:* **[HERE](https://github.com/Uilt12/DataAnalystPortfolioProjects/blob/main/Mission%204%20-%20Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression)**<br />
+*Review the Exploratory Data Analysis Script:* **[HERE]
