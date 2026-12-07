@@ -17,3 +17,5 @@ Comparison of Sales Data using Power BI:
 
 *Review the Multiple Linear Regression Model Script:* **[HERE](https://github.com/Uilt12/DataAnalystPortfolioProjects/blob/main/M4%20Multiple%20Linear%20Regression%20Model)**<br />
 <img width="877" height="545" alt="MLR scatterplot" src="https://github.com/user-attachments/assets/5dbcfa1a-8218-4d76-826e-d5c3e6ea5fd5" />
+
+*Review the Random Forest Script:* **[HERE](
