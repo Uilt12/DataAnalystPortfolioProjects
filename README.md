@@ -19,4 +19,5 @@ Comparison of Sales Data using Power BI:
 <img width="877" height="545" alt="MLR scatterplot" src="https://github.com/user-attachments/assets/5dbcfa1a-8218-4d76-826e-d5c3e6ea5fd5" />
 
 *Review the Random Forest Script:* **[HERE](https://github.com/Uilt12/DataAnalystPortfolioProjects/blob/main/M4%20Random%20Forest)**<br />
+<img width="877" height="545" alt="RF scatterplot" src="https://github.com/user-attachments/assets/9bdd6603-b0e2-498b-a93a-90acf8f42a34" />
 
