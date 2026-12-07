@@ -1,0 +1,21 @@
+/*HOUSE PRICE DATABASE IMPORT*/
+
+import pandas as pd
+from azure.storage.blob import BlobServiceClient
+from io import StringIO
+
+connect_str = "SECRET"
+container_name = "businesscases"
+blob_name = "house_sales_prediction.csv"
+
+container_name="businesscases"
+blob_name="house_sales_prediction.csv"
+
+blob_service_client=BlobServiceClient.from_connection_string(connect_str)
+container_client=blob_service_client.get_container_client(container_name)
+blob_client=container_client.get_blob_client(blob_name)
+
+blob_data=blob_client.download_blob()
+csv_content=blob_data.readall().decode('utf-8')
+
+df_house_price=pd.read_csv(StringIO(csv_content))
