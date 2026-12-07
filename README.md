@@ -1,7 +1,7 @@
 # Portfolio Projects
 ## Following are my Data Analysis projects:
 
-Power BI Sales data comparison:
+Comparison of Sales Data using Power BI:
 <img width="1499" height="839" alt="image" src="https://github.com/user-attachments/assets/aab2292e-7687-4fb6-8097-78b395f21454" />
 <img width="713" height="397" alt="image" src="https://github.com/user-attachments/assets/1d5b5986-33b9-4a35-b0e6-f34eb3bee148" />
 <img width="709" height="394" alt="image" src="https://github.com/user-attachments/assets/817c3867-6494-401f-a322-a7820479040f" />
