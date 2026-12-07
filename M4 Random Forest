@@ -1,0 +1,44 @@
+/*CREATE AND USE RF MODEL TO PREDICT AND COMPARE TO ACTUAL HOUSE PRICES */
+
+/*Task 4.1: Train a Random Forest Regressor model and evaluate its performance.*/
+
+# Import Random Forest Regressor
+from sklearn.ensemble import RandomForestRegressor
+
+# Create and fit the Random Forest model
+model_rf = RandomForestRegressor(n_estimators=1000, random_state=45)
+model_rf.fit(X_train, Y_train)
+
+# Predict the House Price
+y_pred_rf = model_rf.predict(X_test)
+
+# Display a table with Actual vs Predicted values
+results_rf = pd.DataFrame({"Actual Price": Y_test, "Predicted Price": y_pred_rf.round(4)})
+display(results_rf)
+
+# Evaluate Random Forests model performance
+rmse_rf = np.sqrt(mean_squared_error(Y_test, y_pred_rf))
+
+print(f"Random Forest RMSE: {rmse_rf:.4f}")
+
+/*Task 4.2: Create a scatter plot comparing the actual prices and predicted prices for the Random Forest model.*/
+
+# Random Forest Scatter plot
+plt.figure(figsize=(10,6))
+
+# Scatter plot: one dot per house
+sns.scatterplot(x='Actual Price', y='Predicted Price', color= 'blue', marker = 's', data= results_rf) 
+
+plt.title('Actual Prices VS Predicted Prices by Random Forests Model')
+plt.xlabel('Actual Prices')
+plt.ylabel('Predicted Prices')
+plt.show()
+
+/*Task 4.3: Compare the RMSE values of both the MLR and Random Forest models. Which model performs better?*/
+
+# Display a table with Actual values vs Predicted values from both multiple linear regression model and random forests model
+results_mlr_rf = pd.DataFrame({"Actual Price": Y_test, "Predicted Price MLR": y_pred_lr.round(4), "Predicted Price RF": y_pred_rf.round(4)})
+display(results_mlr_rf)
+
+# Print the RMSE for the multiple linear regression model and random forests model
+print(f"RMSE for Multiple Linear Regression: {rmse_lr:.4f}\nRMSE for Random Forests: {rmse_rf:.4f}")
